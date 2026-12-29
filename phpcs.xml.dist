@@ -5,7 +5,9 @@
 
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
 
-	<rule ref="PronamicWP">
+	<config name="testVersion" value="8.3-"/>
+
+	<rule ref="SolveBeamWP">
 		<!-- This is a CLI library, output goes to the GitHub Actions log and not to HTML. -->
 		<exclude name="WordPress.Security.EscapeOutput" />
 
