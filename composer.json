@@ -46,8 +46,8 @@
 	"require-dev": {
 		"phpstan/extension-installer": "^1.4",
 		"phpstan/phpstan": "^2.2",
-		"pronamic/wp-coding-standards": "^2.5",
-		"rector/rector": "^2.6"
+		"rector/rector": "^2.6",
+		"solvebeam/wp-coding-standards": "^2.0.1"
 	},
 	"scripts": {
 		"phpcs": "vendor/bin/phpcs",
